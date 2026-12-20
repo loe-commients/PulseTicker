@@ -1,6 +1,6 @@
 # PulseTicker
 
-A lightweight, self-hosted crypto and stock market news aggregator with a persistent watchlist, live prices, interactive intraday charts, sentiment badges, and automatic 25-second updates.
+A lightweight, self-hosted crypto and stock market news aggregator with a persistent watchlist, live prices, interactive intraday charts, sentiment badges, and automatic 60-second updates.
 
 > **Disclaimer:** News aggregator only. Not financial advice. Headlines, short snippets, and links are credited directly to original publishers; full article text is not scraped or republished.
 
@@ -9,7 +9,7 @@ A lightweight, self-hosted crypto and stock market news aggregator with a persis
 - **Persistent Watchlist:** Search and add/remove crypto coins (e.g. `BTC`, `ETH`, `SOL`) and stock tickers (e.g. `NVDA`, `AAPL`, `MU`). Saved in browser `localStorage`.
 - **Combined & Per-Asset Feeds:** View news for a single ticker or a merged **"All my assets"** feed sorted newest first, with duplicates removed by canonical URL and near-identical headline matching.
 - **Interactive Live Charts:** Built-in HTML5 `<canvas>` charts (`Line` and `Candles`) with volume bars, hover crosshair, High/Low/Start stats, a direct **TradingView ↗** link, and timeframes for **`1m`, `5m`, `10m`, `15m`, `1D`, `1W`, `1M`, `3M`, and `1Y`**.
-- **25-Second Auto-Refresh:** Automatically polls for fresh prices, chart data, and new articles every 25 seconds, with a non-jumping **"N new articles"** banner, a manual **Refresh** button, and a **Pause** toggle.
+- **60-Second Auto-Refresh:** Automatically polls for fresh prices, chart data, and new articles every 60 seconds, with a non-jumping **"N new articles"** banner, a manual **Refresh** button, and a **Pause** toggle.
 - **Filters & Search:** Filter by asset type (crypto/stocks), source, time range (last hour / 24 hours / 7 days), and headline keyword.
 - **Sentiment Badges:** Displays `bullish` / `bearish` / `neutral` badges when a Marketaux API token is configured.
 - **Fault Isolation & Security:** Uses `Promise.allSettled()` so one rate-limited or offline source never breaks the rest. API keys stay server-side in `.env`, all external text is sanitized and rendered safely with `textContent`, `helmet` enforces a strict Content Security Policy, and `express-rate-limit` protects `/api/*`.
